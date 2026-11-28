@@ -640,7 +640,7 @@ senkapsule en la vitreo aŭ en la antaŭa okulĉambro.
 ###### Cerba cisticerkozo
 okazigas diversajn klinikajn simptomojn laŭ la lokiĝo de la cisticerko.
 Ĉe la duono de la kazoj ekestas epilepsio, kiu montriĝas kelkajn
-semajnojn post la infektiĝo. Dum lokalizado de 1a cisticerkoj en la
+semajnojn post la infektiĝo. Dum lokalizado de la cisticerkoj en la
 akvodukta regiono de la cerbo povas, kaŭze de okluzio, estiĝi interna
 hidrocefalo kaj simptomoj de cerba tumoro.
 
@@ -983,7 +983,7 @@ adhera organo por alkroĉado.
 
 Trematodoj estas hermafroditoj, t.e. en ĉiu unuopa vermo troviĝas
 kompletaj maskla kaj femala seksaparatoj (escepto: sĥistosomoj).
-Trematodoj havas (kontraŭe al 1a cestodoj) intestan kanalon, kiu tamen
+Trematodoj havas (kontraŭe al la cestodoj) intestan kanalon, kiu tamen
 ne havas elirejan anuson; la trematoda nutraĵo sekve estas parte
 digestita, parte vomita.
 
