@@ -1,11 +1,13 @@
 /* -*- Mode: Prolog -*- */
 :- module(markdown,[
-    parse_markdown_file/3
+    parse_markdown_file/3,
+    normigu_markdown_body/2
 ]).
 
 :- set_prolog_flag(encoding,utf8).
-:- use_module(library(yaml)).
 
+:- use_module(library(yaml)).
+:- use_module(library(pcre)).
 
 :- multifile yaml:tagged/3.
 :- dynamic yaml:tagged/3.
@@ -17,6 +19,19 @@ parse_markdown_file(FilePath, FrontmatterDict, Body) :-
         read_frontmatter_and_body(Stream, FrontmatterDict, Body),
         close(Stream)
     ).
+
+normigu_markdown_body(Body,Normigita) :-
+    % forigu html-komentojn
+    re_replace('(?s)<!--.*?-->'/mg,'',Body,N1),
+    % forigu CSS
+    re_replace('(?s)<style>.*?</style>'/mg,'',N1,N2),
+    % forigu html-atributojn enŝovitajn kiel [io]{atributoj}
+    re_replace('(?s)\\[(.*?)\\]\\{.*?\\}'/mg,'\\1',N2,N3),
+    % forigu formulojn $...$
+    re_replace('\\$[^\\s][^\\$]*?\\$'/g,'',N3,N4),
+    % forigu HTML-etikedojn
+    re_replace('</?[a-z][^>]+>'/ig,'',N4,Normigita).
+         
 
 % laŭlinia legado rekonante '---' kiel limo de la kapo
 read_frontmatter_and_body(Stream, Frontmatter, Body) :-

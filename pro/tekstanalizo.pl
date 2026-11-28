@@ -516,7 +516,8 @@ text_content_([_|R1],R2) :-
     text_content_(R1,R2).
 
 markdown_teksto(Dos,Titolo,File) :-
-    parse_markdown_file(File,Kapo,Enhavo),
+    parse_markdown_file(File,Kapo,Korpo),
+    normigu_markdown_body(Korpo,Enhavo),
 
     % titolo, aŭtoro
     once((
