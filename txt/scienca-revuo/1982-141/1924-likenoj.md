@@ -142,7 +142,7 @@ Fig. 2: Nombro da specioj funkcie de la studita areo (areo-specia kurbo).
 
 Fakte, pluraj aŭtoroj evidentigis, ke la nepliiĝo de la nombro da specioj
 plej ofte — se ne ĉiam — devenas de laciĝo de l' observanto, kiu emas forgesi
-ne tre videblajn speciojn post obervado. Objektivaj studoj montras, ke la
+ne tre videblajn speciojn post observado. Objektivaj studoj montras, ke la
 nombro da specioj daŭre kreskas logaritme ([Gounot]{.maldense} 1969; [Gounot - Calleja]{.maldense}
 1962; [Roux - Rieux]{.maldense} 1980; fig. [3](#bld-3) de ĉi tiu artikolo). Tial la determino de la minimuma areo per tiu metodo ne estas objektiva, tiom pli, ke la formo de la
 kurbo dependas de la adoptita skalo ([Roux - Rieux]{.maldense} 1980, 75).
