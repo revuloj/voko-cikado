@@ -257,7 +257,7 @@ filipsitito aŭ bazanito (resp. tefrito) impresas al ni en la
 [Streckeisen]{.maldense}-diagramo tute nekonformaj. Evidentas, ke se la 
 *APF*-triangulo devas havi --- samkiel *QAP* --- ĥarakteron de substanca
 sistemo, restas nenio alia, ol rekalkuli la partopren-kvantojn de la
-diversaj feld-spatoidoj al unueca silic-nivelo, ekz. la nefelina.
+diversaj feldspatoidoj al unueca silic-nivelo, ekz. la nefelina.
 Kalkule ĝi ne prezentas obstaklon, dum la rezulto de ĉi alproksimiĝo
 plurrilate alportas profiton. Sed ĝi signifas, ke projekcipunktoj de
 rokaĵoj, kiuj enhavas egalajn kvantojn da diversaj feldspatoidoj, situos

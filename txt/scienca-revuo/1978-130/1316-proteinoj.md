@@ -72,7 +72,7 @@ alkalmasak.
 Al la plej gravaj problemoj de nia jarcento apartenas la fenomeno de
 monda malsato. Pro tio prezentiĝis la projekto, ke la ĉi-rilataj
 esploradoj kaj fortostreĉoj okupu emfazitan lokon kadre de planata
-Universitato de Unnuĝintaj Nacioj (la rezidejo verŝajne estos en Tokio)
+Universitato de Unuĝintaj Nacioj (la rezidejo verŝajne estos en Tokio)
 inter la "premaj tutmondaj problemoj de homa pluvivado, evoluado kaj
 bonfarto" tiel nomataj laŭ la Ĉarto de tiu ĉi Universitato. Temas antaŭ
 ĉio pri la ekkono de bazaj nutraj bezonoj en la dieto de homoj, kiuj
