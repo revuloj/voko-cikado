@@ -154,7 +154,7 @@ gravaj kubopunktoj, kaj specojn de ebenaj figuroj, aperontaj kiel intersekcaĵoj
 La sinsekvo de l' unuaj tri punktoj evidente jenos: $A,B,D$. Plua vicordo
 dependos de la normaldirekto. Por $\psi<\operatorname{arkkot}(\operatorname{kos}\varphi+\sin\varphi)$ ĝi estos $C,O$,
 por $\psi>\operatorname{arkkot}(\operatorname{kos}\varphi+\sin\varphi)$ ĝi estos $E,O$. Okaze de $\psi=\operatorname{arkkot}(\operatorname{kos}\varphi+\sin\varphi)$
-ja por ĉiu $\varphi$ ekzistas unu ebeno, pasanta tra ambau punktoj $C$ kaj $E$. Sekve
+ja por ĉiu $\varphi$ ekzistas unu ebeno, pasanta tra ambaŭ punktoj $C$ kaj $E$. Sekve
 validas:
 
 \begin{align}
@@ -182,7 +182,7 @@ $A,B,D,E,O$. En tab. [1](#tab-1) demonstriĝas:
     kubo.
 
 Devenigon de l'ebenfiguraj specoj prezentas fig. [5](#bld-5) kaj [6](#bld-6). La kalkulo de la
-duobla integralo estas — helpe de la fubina[^1] teoremo — trasformita en la
+duobla integralo estas — helpe de la fubina[^1] teoremo — transformita en la
 kalkulon de la du integraloj simplaj. La integralado laŭ $\psi$ estas plenumita
 analitike, tiu laŭ $\varphi$ numere per la simpsona[^2] metodo.
 
