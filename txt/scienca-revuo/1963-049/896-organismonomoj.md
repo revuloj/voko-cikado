@@ -154,7 +154,7 @@ reguloj kaj de la naturo de la biologiaj sciencoj mem. Sed multe pli
 grave estas ke la sistematikaj konceptoj ne respondas al la komunlingvaj bezonoj. Tamen, el ĉi tiu fonto oni ĝis nun ĉerpis la grandan
 plimulton de la organismaj nomoj en Esperanto.
 
-La baza unuo de la scienca nomenklaturo estas la genro, kies nomo onrdinare estas simpla aŭ kunmetita substantivo latina; ĝi povas ankaŭ esti latinforma transskribaĵo el greka aŭ alilingva orgino. Por distingi la speciojn oni aldonas duan vorton, ordinare latinan adjektivon,
+La baza unuo de la scienca nomenklaturo estas la genro, kies nomo ordinare estas simpla aŭ kunmetita substantivo latina; ĝi povas ankaŭ esti latinforma transskribaĵo el greka aŭ alilingva origino. Por distingi la speciojn oni aldonas duan vorton, ordinare latinan adjektivon,
 alian substantivon aŭ genitivon aŭ participon.
 
 Jam en la Fundamento oni trovas amason da organismaj nomoj
@@ -168,7 +168,7 @@ limako, ekzemple, ricevis jenan difinon: "**1.** = gastropodo. **2.** Surtera
 molusko el la klaso de gastropodoj, relative granda besto sen konko,
 manĝanta precipe vegetaĵojn (Limax)". Pli malbone estas kiam nomo
 \[estas\] evidente formita el la sciencaj genra nomo, sed el la tradukoj vidiĝas
-apartenanta al tute alia genro; ekz. fringelo sedube estas formita el
+apartenanta al tute alia genro; ekz. fringelo sendube estas formita el
 [Fringilla]{.maldense}, sed la tradukoj en la Fundamento montras ke temas pri
 [Carduelis spinus]{.maldense}, dum fringo pli-malpi precize respondas al [Fringilla]{.maldense}!
 
@@ -193,7 +193,7 @@ solvo estas malfacile trovebla.
 
 Oni rimarkas ke vortaroj kaj literaturo ofte donas por la sama
 organismo diversajn nomojn, proponitajn de diversaj aŭtoroj. Tial mi
-emas proponi ke oni fondu laborgrupon konsistan el fakuloj en diversaj mondpartoj, kiu ellaboru liston de komunlingvaj nomj de la organismoj, kiuj evidente bezonas tiajn nomojn, laŭ la modelo de la menciita komitato de la Norvega Zoologia Asocio. Bonan bazon kredeble
+emas proponi ke oni fondu laborgrupon konsistan el fakuloj en diversaj mondpartoj, kiu ellaboru liston de komunlingvaj nomoj de la organismoj, kiuj evidente bezonas tiajn nomojn, laŭ la modelo de la menciita komitato de la Norvega Zoologia Asocio. Bonan bazon kredeble
 prezentos la Plena Ilustrita Vortaro kiam ĝi aperos. Havanta jam iom
 da sperto pri la temo, rilate al mia nacia lingvo, kiel ankaŭ al Esperanto mi kun plezuro kunlaborus aŭ organizus tian laborgrupon. La
 plej grava problemo eble estos la financado de la eldono de la certe ampleksaj listoj.
@@ -213,14 +213,14 @@ estis la internacia lingvo de la intelektularo. Sed lia vere genia ideo
 estis difini la genron kiel la bazan unuon nomenklaturan. El tio sekvas
 la konata regulo ke la ĉefnomo montras la genron, dum la specio portas la nomon de la genro, al kiu ĝi apartenas kun aldonita adjektivo
 aŭ sim. montranta la specion. La 10a eldono (1758) de lia verko
-["Systema Naturae"]{.maldense} estas poste difinita kiel la bazo kaj komenco de la bilogiaj nomenklaturoj.
+["Systema Naturae"]{.maldense} estas poste difinita kiel la bazo kaj komenco de la biologiaj nomenklaturoj.
 
 Sur tiu bazo oni plu konstruadis dum pli ol 200 jaroj, kaj kompreneble aperis multaj komplikaĵoj. La sistemo, kvankam bazita sur
 la naturo, tamen estas homa artefarita eltrovaĵo, kaj la naturo ne ĉiam
 facile lasas sin enpremi en la kvadratojn de poŝtmarka albumo. Dum
 la pli ol 200 jaroj oni trovis milojn kaj milojn da novaj specioj kaj
 genroj, priskribis ilin kaj donis al ili nomojn laŭ la sistemo de [Linné]{.maldense}.
-Sed ankaŭ sciencistoj povas erari aŭ miskompreni au veni al novaj
+Sed ankaŭ sciencistoj povas erari aŭ miskompreni aŭ veni al novaj
 konkludoj, la sciencoj ja ĉiam progresadas. Okazis ke pluraj sciencistoj
 priskribis la saman organismon sub diversaj nomoj, eble pro malatento,
 eble ĉar iu diagnozo estis malpreciza; okazis ke oni diagnozis junan

@@ -39,7 +39,7 @@ en Sovetunio ekzistis scienca tradicio (almenaŭ la tradicio!)
 pri raketa teorio, ĉar tie vivis kaj laboris [Ciolkovski]{.maldense}, kiu la unua donis al la homaro la ideon pri raketa tekniko kaj pri la interplaneda vojaĝo. Kio koncernas la praktikan vidpunkton, ni devas memori precipe la grupon de entuziasmaj pioniroj el
 Germanujo, kun [Verner Braun]{.maldense} kiel la plej inteligenta aktivulo. Precipe en la persono de [Braun]{.maldense} estis koncentrigitaj:
 bonega teoria eruditeco, senlaca eksperimentemo (kun la
-sopiro al ĉiama pliperfektigo de raketoj) kaj fanatika entuziasmo por la estonta interplaneda vojaĝo nepre neceŝaj
+sopiro al ĉiama pliperfektigo de raketoj) kaj fanatika entuziasmo por la estonta interplaneda vojaĝo nepre necesaj
 kondiĉoj por grandaj sukcesoj.
 
 
@@ -133,7 +133,7 @@ des pli longigita, ekscentra, ju pli granda estas la komenca rapido. La
 samo okazos se ni ne ĵetis la objekton paralele al la horizonto, sed je
 iu angulo. Ĉiuokaze la orbito estos elipso, kun sia plej proksima loko
 -- *perigeo* -- kaj sia plej malproksima loko -- *apogeo*. Ĉiu elipso havas du
-fokusojn kaj, laŭla *unua Keplera leĝo*, en unu el ili troviĝas la Tero
+fokusojn kaj, laŭ la *unua Keplera leĝo*, en unu el ili troviĝas la Tero
 (en la fokuso proksima al la perigeo - bildo [3](#bld-3)).
 
 ![](210-interplaneda_flugo-3.png)
