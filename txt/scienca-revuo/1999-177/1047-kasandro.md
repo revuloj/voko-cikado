@@ -1,5 +1,5 @@
 ---
-title: “Kassandra” de Christa Wolf Mito kaj Realo
+title: “Kassandra” de Christa Wolf - mito kaj realo
 subtitle: Pri la problemo de tradicio
 author: Tamara Said-Battalova
 lang: eo

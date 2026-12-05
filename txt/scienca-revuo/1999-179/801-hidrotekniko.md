@@ -1,5 +1,5 @@
 ---
-title: Modeleksperimentoj pri Hidroteknikaj Objektoj de Montara Akvorezervejo
+title: Modeleksperimentoj pri hidroteknikaj objektoj de montara akvorezervejo
 author: Ottó Haszpra
 lang: eo
 magazine: Scienca Revuo

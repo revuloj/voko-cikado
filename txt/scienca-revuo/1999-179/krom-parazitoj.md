@@ -1,5 +1,5 @@
 ---
-title: Medicina Parazitologio
+title: Medicina parazitologio
 subtitle: Helmintozoj - Hompatogenaj platvermoj
 author: R. Sachs
 lang: eo

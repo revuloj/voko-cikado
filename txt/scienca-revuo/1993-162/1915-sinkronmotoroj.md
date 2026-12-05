@@ -1,12 +1,12 @@
 ---
-title: Influo de la Balanciĝo de Elektra Reta Frekvenco al Funkciado de sinkronaj motoroj movantaj inerciajn masojn
+title: Influo de la balanciĝo de elektra reta frekvenco al funkciado de sinkronaj motoroj movantaj inerciajn masojn
 author: 
     - Ivan Uhlíř
     - Petr Chrdle 
 lang: eo
 magazine: Scienca Revuo
 volume: 162
-year: 1958
+year: 1993
 keywords: 
     - sinkrona motoro
     - elektra frekvenco

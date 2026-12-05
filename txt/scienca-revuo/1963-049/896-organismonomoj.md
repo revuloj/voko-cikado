@@ -65,7 +65,7 @@ oni ricevas indikojn pri entute sep diversaj fiŝoj! Por forigi tiajn neregulaĵ
 de ĉiuj vertebruloj trovitaj en Norvegujo kun rekomendo uzi nur tiujn
 nomojn en lernolibroj, popularscienca literaturo k. t. p., kaj ankoraŭ
 eldonos similajn listojn pri la senvertebruloj, kiuj bezonas nacilingvajn
-nomojn. Simila laboro kredeble estas farita ankaŭ en kelkaj aliaj landoj, kaj sendube estas tre utila por unueciog de la nacilingvaj nomoj
+nomojn. Simila laboro kredeble estas farita ankaŭ en kelkaj aliaj landoj, kaj sendube estas tre utila por unuecigo de la nacilingvaj nomoj
 de la organismoj.
 
 Fine la nacilingvaj nomoj de organismoj ofte estas mallertaj,
@@ -160,9 +160,9 @@ alian substantivon aŭ genitivon aŭ participon.
 Jam en la Fundamento oni trovas amason da organismaj nomoj
 evidente formita el scienca genra nomo ekhavis la signifon de specio
 ke ili estas destinitaj ne ekzakte por la koncerna genro, sed por pli
-vasta komunligva senco. Ekzemple la nomo limako ŝajnas esti destinita ne por la genro [Limax]{.maldense}, sed por la tuta klaso de gastropodoj. Similan
+vasta komunlingva senco. Ekzemple la nomo limako ŝajnas esti destinita ne por la genro [Limax]{.maldense}, sed por la tuta klaso de gastropodoj. Similan
 procedon aplikis ankaŭ la plimulto de postaj aŭtoroj. Tio povas
-kaŭzi malfacilaĵoin, sed ordinare el la kunteksto evidentiĝas la celita
+kaŭzi malfacilaĵojn, sed ordinare el la kunteksto evidentiĝas la celita
 enhavo de la termino. Verkante la difinojn por la aperonta Plena Ilustrita Vortaro mi grandparte evitis la vortojn genro, specio; la vorto
 limako, ekzemple, ricevis jenan difinon: "**1.** = gastropodo. **2.** Surtera
 molusko el la klaso de gastropodoj, relative granda besto sen konko,
