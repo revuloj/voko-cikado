@@ -1612,7 +1612,7 @@ antaŭ pli vasta uzado en esperantlingva fakliteraturaĵo. La nomoj de la
 parazitaj infektoj do ne estas neologismoj, sed strikte aplikita kreiva
 agmaniero uzante la nemiskompreneblan eblon de la Internacia Lingvo.
 
-## Bililiografio
+## Bibliografio
 
 Dum kompilado de la kompendio multe helpis la studado de la sekvaj
 lernolibroj:

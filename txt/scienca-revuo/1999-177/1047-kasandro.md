@@ -63,7 +63,7 @@ Tiamaniere la heroino de ŝia verko respegulas la formulon de
 tragika senelireco, komuna por multaj heroinoj de [Wolf]{.maldense}: “Ne estas
 loko. Nenie”[^5].
 
-[^1]: Wolf, Christa, “Darstellung. Deutung. Diskussion”, Miinchen, Franke-Verlag, 1984,142
+[^1]: Wolf, Christa, “Darstellung. Deutung. Diskussion”, München, Franke-Verlag, 1984,142
 
 [^2]: Ross, W. - lin citas supre citita aŭtorino: ibid.
 
@@ -158,7 +158,7 @@ eŭropa socio; ŝi opinias, ke tio estas:
 
 1. domino de viroj en eŭropa civilizacio;
 
-2. forigo de virinoj, kiuj transformiĝas el “subjeko” en “objekton”;
+2. forigo de virinoj, kiuj transformiĝas el “subjekto” en “objekton”;
 
 3. “nekrofilio” kiel grava trajto de eŭropa pensmaniero kun ĝia kulto de mortintoj;
 
