@@ -305,7 +305,7 @@ Tie ĉi la sekvonta vico estas ordonata: *ĉefa nombro*,
 *speciala aldon-nombro*, *ĝenerala aldon-nombro*.
 
 Kompreneble la uzanto de la DK
-devas uzi la eblan dividon nur gis tiu grado, kiu respondas al la
+devas uzi la eblan dividon nur ĝis tiu grado, kiu respondas al la
 intencita celo. Tro granda nombro da ciferoj kaj trouzado de
 aldonnombroj malpliigas la klarecon pli, ol ili pligrandigas ĝin, kaj
 krome kaŭzas nenecesan malŝparon de tempo.
@@ -376,7 +376,7 @@ terapio.
 
 La libro aŭ artikolo kiu devas esti enlistigata, unue estas enordigata
 en la kartaron laŭ la unua DK-nombro, do laŭ la ĉefa ideo; se temas
-pri tre ampleksaj literaturlistoj --- ĉe sufice grandaj bibliotekoj
+pri tre ampleksaj literaturlistoj --- ĉe sufiĉe grandaj bibliotekoj
 ktp. ---, oni tuj pretigas duan kaj, se necese, trian slipon, por havi
 la indikon en la kartaro ankaŭ sub la akcesoraj nocioj. La serĉado je
 fontoj per tio estas fundamente faciligata.
@@ -422,13 +422,13 @@ b.
 621.394                     Telegrafa tekniko.
 621.395                     Telefona tekniko.
 621.396                     Senfadena tekniko. Radiotekniko.
-621.397                     Bildo-transigacio. Televidado.
+621.397                     Bildo-transigado. Televidado.
 621.398                     Aparatoj por teleanoncado, telemezurado kaj teledirektado.
 --------------------------- ---------------------------------------------------------------
 
-Por kelkaj subnocioj die ĉi nomitaj ĉefaj grupoj eble rezultas
+Por kelkaj sub-nocioj die ĉi nomitaj ĉefaj grupoj eble rezultas
 sufiĉe longaj cifero-serioj. Se iu literaturkartaro enhavas nur
-limigitan nombron da f poj, ekz. nur la grupojn 621.317 ＝ elektra
+limigitan nombron da fako-grupoj, ekz. nur la grupojn 621.317 ＝ elektra
 mezurtekniko, 621.395 ＝ telefona tekniko kaj 621.396 ＝ radiotekniko,
 oni povas, skribante la kartojn de la kartaro, apliki *litero-signojn* por
 ĉiu grupo, ĉe niaj ekzemploj eble M, F kaj R. En la menciitaj DK
@@ -451,7 +451,7 @@ F 623       ＝ telefonaj aŭdiloj.
 R 82        ＝ perturboj de radioaparatoj.
 ----------- ---------------------------------------------------------------
 
-Sed se temas pri la DK-nombrado de skribajoj, kiuj devas eliri el la
+Sed se temas pri la DK-nombrado de skribaĵoj, kiuj devas eliri el la
 propra laborejo, la aplikado de litero-signoj kiel mallongigo devas esti
 evitata.
 
@@ -481,7 +481,7 @@ kritikojn al la internacia komisiono.
 
 La klasado estas arto, kiu kiel ĉiu cetera arto estas lernebla nur dum
 sufiĉe longa praktiko. La supraj traktajoj estiĝis el la praktiko de
-la enordigo laŭ la DK. lli tute ne povas doni plenan bildon de tiu ĉi
+la enordigo laŭ la DK. Ili tute ne povas doni plenan bildon de tiu ĉi
 ordigosistemo, sed devas varbi por ĝia disvastigo kaj ĝusta aplikado.
 Se ĉi tiuj linioj ankaŭ sukcesas montri, kiel la DK povas konstrui
 pontojn inter la fakuloj de la tuta mondo, ĝia celo estos atingita.
