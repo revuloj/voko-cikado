@@ -636,13 +636,14 @@ voku ekz-e:
         <fileset dir="bld" includes="papero.jpg"/>
       </copy>
 
-      <!-- transformu per Pandoc -->
+      <!-- transformu la artikolojn per Pandoc -->
       <apply executable="pandoc" parallel="false" dest="${destino}">
         <arg value="-s" />
         <arg value="-t" />
         <arg value="html" />
 
         <arg value="--lua-filter=${fonto}/artikolo.lua" />
+        <arg value="--lua-filter=${fonto}/frontmatter-filters.lua" />
         <arg value="--include-in-header=${fonto}/artikolo_kapo.html" />
 
         <!-- permesu formulojn per MathJax / mhchem -->
@@ -664,8 +665,9 @@ voku ekz-e:
       <!-- 3. Kreu enhavon en index.html -->
       <echo file="${destino}/enhavlisto.csv" append="false" message='"dosiero","titolo","aŭtoro","jaro","numero",${line.separator}' />
 
-      <!-- 2. Fast Pass: Extract metadata for ALL files to rebuild the CSV fresh -->
-      <!-- Per force="true" ni legas en ĉiuj dosieroj, ne nur la pli novaj -->
+      <!-- ekstraktu meta-datumojn el ĉiuj artikoloj
+        por krei CSV-dosieron el kiu ni kreos la enhavliston -->
+      <!-- por certigi kompletan enahvtabelon, per force="true" ni legas en ĉiuj dosieroj, ne nur la pli novaj -->
       <apply executable="pandoc" parallel="false" force="true">
         <arg value="-t" />
         <arg value="markdown" />
@@ -680,6 +682,7 @@ voku ekz-e:
         <fileset dir="${fonto}" includes="**/*.md" />
       </apply>     
 
+      <!-- kreu enhavpaĝon index.html -->
       <exec executable="pandoc">
        <!-- <arg value="-f" />
         <arg value="csv" /> -->
@@ -693,8 +696,10 @@ voku ekz-e:
         <arg value="${destino}/enhavlisto.csv" />
       </exec>     
 
+      <!-- kopiu bildojn (PNG, SVG) al la celdosierujo -->
       <copy todir="${destino}">
-        <fileset dir="${fonto}" includes="**/*.png"/>
+        <fileset dir="${fonto}"
+          includes="**/*.png, **/*.svg"/>
         <mapper type="flatten"/>
       </copy>
    </target>
