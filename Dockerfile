@@ -46,7 +46,11 @@ FROM swipl:stable
 # servu kaj la verkojn kaj la citaĵoservon, tiel oni povas ankaŭ eliri el la
 # serĉo en la tekstojn rekte....
 
-RUN useradd -ms /bin/bash -u 1003 cikado 
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    sqlite3 \
+    && rm -rf /var/lib/apt/lists/* \
+    && useradd -ms /bin/bash -u 1003 cikado 
+
 USER cikado:users
 
 #RUN ls /home/ && mkdir /home/cikado/xml && mkdir /home/revo/txt
