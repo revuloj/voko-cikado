@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Tio estas la eldono de voko-cikado
-eldono=2r
+eldono=2s
 
 target="${1:-helpo}"
 
