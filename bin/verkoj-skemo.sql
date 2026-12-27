@@ -38,3 +38,6 @@ END;
 
 -- INSERT INTO cit_fts(rowid, cit_fraz) VALUES (1, 'Erster Beispielsatz');
 -- SELECT rowid, cit_fraz FROM cit_fts WHERE cit_fraz MATCH 'Beispiel';
+-- SELECT rowid, cit_fraz, bm25(cit_fts) AS score FROM cit_fts WHERE cit_fts MATCH '"jarcento"' ORDER BY CASE WHEN cit_fraz LIKE '%jarcento%' THEN 0 ELSE 1 END, bm25(cit_fts) ASC LIMIT 20;
+
+-- regex: https://antonz.org/sqlean-regexp/

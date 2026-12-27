@@ -12,4 +12,5 @@ epubcheck/
 xdxf/
 tmp/
 txt/ekstraj/
+sql/*db
 
