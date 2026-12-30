@@ -14,6 +14,7 @@
 :- use_module(library(http/json)).
 :- use_module(library(xpath)).
 %:- use_module(agordo).
+:- use_module('util').
 :- use_module('markdown').
 
 % faktoj:
@@ -120,6 +121,28 @@ save_vrk(V) :-
 	    save_vrk(Out,V),
 	    close(Out)
 	).
+
+/**
+ * Kalkulas kiuj ngramoj okazas en kiom da frazoj de iu verko
+ */
+ngrams_vrk(Vrk,Ngrams) :-
+    findall(
+        NGram-FNo,
+        (
+            cit(Vrk:_VNo,_Skc,Frazo,FNo),
+            ngrams(Frazo,4,Ngrj),
+            member(NGram,Ngrj)
+        ),
+        Paroj
+    ),
+    keysort(Paroj,Sorted),
+    group_pairs_by_key(Sorted,Grouped),
+    maplist(fraz_count,Grouped,Counts),
+    keysort(Counts,Ascending),
+    reverse(Ascending,Ngrams).
+
+fraz_count(Ngram-FrazList,FrazCount-Ngram) :-
+    length(FrazList,FrazCount).        
 
 %! struct_biblio(+Vrk_No,-Titolo,+File,--Ign) is det
 %
