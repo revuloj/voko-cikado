@@ -50,8 +50,8 @@ maroj, ĝi tute simple realigis tiun intereson per alproprigo de la
 koncerna maro kaj tenis ĝin kiel sian ĝis iu pli forta ŝtato forprenis
 de ĝi la regadon. La Fenicianoj kaj Kartagianoj tiamaniere monopoligis
 la navigacion sur la Mediteraneo ĝis ili venis en konflikton
-kun la Romianoj, kiuj konsideris tiun maron sia („*Mare nostrum*” -
-nia maro). Kiam tiaspecaj konfliktoj akriĝis kaj kiam la partioj,
+kun la Romianoj, kiuj konsideris tiun maron sia („*Mare nostrum*” -- nia maro).
+Kiam tiaspecaj konfliktoj akriĝis kaj kiam la partioj,
 estante proksimume same fortaj, ne povis riski militon, okazadis ankaŭ
 kontrakta reguligo de la navigacio, kiel tion pruvas la kontrakto inter
 Romio kaj Kartagio de la jaro 348 antaŭ nia erao. Ankaŭ la grekaj
@@ -331,8 +331,8 @@ mejloj. La linio kiu kunligas ĉiujn punktojn, kie la arkoj kruciĝas,
 formas la eksteran limon de la teritoria maro. Tio ebligas la evitadon
 de malgrandaj golfoj, enfluejoj de riveroj ktp. La tria metodo estas
 tiu de tiel nomataj „poligonaj linioj”. Laŭ tiu metodo oni tiras rektajn
-liniojn inter la elstaraj punktoj de la marbordo, inkluzivante ĉiujn In-
-sulojn kaj insuletojn, kio kreas multajn angulojn. Tial la metodo
+liniojn inter la elstaraj punktoj de la marbordo, inkluzivante ĉiujn Insulojn
+kaj insuletojn, kio kreas multajn angulojn. Tial la metodo
 nomiĝas plurangula. La ŝtatoj aplikis multe ankaŭ tiun metodon kaj ĝi
 estis principe rekonita de la Internacia Kortumo en la konflikto de
 Britio kaj Norvegio pro la fiŝkaptado. La Kortumo deklaris, ke

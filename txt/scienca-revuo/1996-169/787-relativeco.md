@@ -1,5 +1,5 @@
 ---
-title: Pri la Relativeca Principo
+title: Pri la relativeca principo
 author: José Lourenço Cindra
 lang: eo
 magazin: Scienca Revuo

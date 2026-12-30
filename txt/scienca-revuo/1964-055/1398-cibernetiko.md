@@ -5,7 +5,7 @@ author:
     - K. Siwicki (tradukinto)
 lang: eo    
 magazine: Scienca Revuo
-volume: 53-54
+volume: 55-56
 year: 1964 
 keywords: 
     - cibernetiko
@@ -76,7 +76,7 @@ Ideala cibernetika maŝino estas la maŝino dotita nur per la
 kapableco de distingado, kio por ĝi estas "bona" kaj kio estas "malbona";
 ĉiujn aliajn informojn ĝi devus mem por si akiri.
 
-Ĝuste sur tia principo funkcias organismoj. Post la naskiĝo organismo estas kapabla nur distingi plezuron kaj malagrabalaĵon; aliajn
+Ĝuste sur tia principo funkcias organismoj. Post la naskiĝo organismo estas kapabla nur distingi plezuron kaj malagrablaĵon; aliajn
 informojn ĝi ĉerpas el la sperto, riĉiĝanta dum trakuro de la vivo.
 
 Mekanismo jam forĵetita de scienco, kiu celas al la traktado de

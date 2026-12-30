@@ -165,11 +165,11 @@ poste por fluidigi kaj surpentri la pigmentojn. La terebinto sekve efikas kiel
 ideala *katalizoro* inter vakso kaj pigmentoj, lante malaperonta, post kiam
 ĝia kunliga tasko estas plenumita. La eraro de antaŭaj esplorintoj — kiuj
 eventuale pensis pri aplikado de terebinto kiel solvento (malvarma metodo)
--- konsistas do en nur unufoja miksado de vakso kaj pigmento, kiu tute koeca pasto estas tro aĉa por permesi facilan kaj delikatan pentradon. La de
+-- konsistas do en nur unufoja miksado de vakso kaj pigmento, kiu tute koteca pasto estas tro aĉa por permesi facilan kaj delikatan pentradon. La de
 mi sekvata rezonmaniero pri la procedo estas sinoptike resumita en tab. [1](#tab-1), [2](#tab-2).
 
 [Tab. 1]{#tab-1}: Maniero fari vakson manipulebla kiel pentrosubstanco
-(1., 2. -- varmaj metdoj; 3.-6. malvarmaj metodoj)
+(1., 2. -- varmaj metodoj; 3.-6. malvarmaj metodoj)
 
 |eblecoj | prijuĝoj laŭ aŭtentaĵoj |prijuĝoj laŭ eksperimentoj |
 |---|---|---|
@@ -201,7 +201,7 @@ La tradukon al Esperanto faris [Manuel Halvelik]{.maldense}.
 |1. miksi pigmenton senpere kun la medio (ekz. oleofarboj)|pigmentoj miksitaj kun enkaŭstika vakso havigas kaĉan paston neutiligeblan en artpentrado|
 |2. solvi solidajn kolorpastojn (ekz. akvofarbojn)|bloketoj de kolorigita vakso estas fluidigeblaj per terebinto, sed oni ne povas senĝene, rapide kaj spontane pentri; la substanco postulas pli da atento kaj zorgo ol la pentrado mem|
 |3. apliki solidajn kolorpastojn senpere (ekz. krajonojn) | la procedo tute ne konformas al la donitaĵoj de enkaŭstika arto|
-|4. unue apliki ligosubstancon al la portanto kaj poste surpentri pigmentojn solvitajn en iu flui daĵo (ekz. fresko-arto)|la enkaŭstika vakso facile ŝmireblas sur portanton kaj restas firme sur ĝi fiksita; la pigmentoj diluitaj per terebinto + natrihidroksido facile kaj spontane estas pentreblaj sur tiu fono|
+|4. unue apliki ligosubstancon al la portanto kaj poste surpentri pigmentojn solvitajn en iu fluidaĵo (ekz. fresko-arto)|la enkaŭstika vakso facile ŝmireblas sur portanton kaj restas firme sur ĝi fiksita; la pigmentoj diluitaj per terebinto + natrihidroksido facile kaj spontane estas pentreblaj sur tiu fono|
 
 Konkludo: Sola teĥniko 4. respondas al ĉiuj postuloj
 

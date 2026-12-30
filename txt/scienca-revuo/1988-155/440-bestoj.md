@@ -146,7 +146,7 @@ per elektraj signaloj. Al tio ĉi ni revenos pli poste. La nombro da
 signaloj utiligataj de ĉiu specio estas tre limigita. Klopodoj nombri
 ilin kondukis al la konkludo, ke eĉ ĉe la socie plej evoluintaj
 vertebruloj la nombro de la disponeblaj signaloj ne superas 30-40, ĉe
-instektoj eble 10-20.
+insektoj eble 10-20.
 
 Ankaŭ la homaj lingvoj baziĝas sur 20 - 60 fonemoj, sed la grandega
 diferenco konsistas en tio, ke ni povas kombini tiujn fonemojn en

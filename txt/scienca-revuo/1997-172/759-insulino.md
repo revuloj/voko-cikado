@@ -212,7 +212,7 @@ komputoro-apogite per la sistemo MATHLAB 4.2.
 ### 3. Eksperimentaj procedoj
 
 Estis efektivigita unua serio de provoj por la kristaliĝo de insulino
-elirante de la enkonduko de antaŭe fíksitaj volumoj de ĝermaj kernoj
+elirante de la enkonduko de antaŭe fiksitaj volumoj de ĝermaj kernoj
 ricevitaj per du diferencaj procedoj, kiuj estas priskribitaj de
 [Schlichtkrull]{.maldense} k. [Nøring]{.maldense} (1958). En tiu kazo oni uzis tri preparaĵojn de
 ĝermoj, kies grandecodistribuo je kernoj elmontris --- el ambaŭ procedoj
@@ -291,7 +291,7 @@ rapide.
 Samfoje oni observas similan influon rilate al la koeficiento totala de
 la kreskado $k_g$, kvankam ĉiuj eksperimentoj efektiviĝas ĉe la
 ĉirkaŭeja temperaturo de 20 °C kaj ĉe konstanta turnmovigo de 85
-rotacoj/m. Tamen, la hidrodinamikaj kondiĉoj en la kristaliza medio
+rotac\[i\]oj/m. Tamen, la hidrodinamikaj kondiĉoj en la kristaliza medio
 ŝajnas esti favorigitaj ankaŭ per la pli forta malgrandiĝo de la averaĝa
 grandeco de la kristalkernoj, ĉar la kvanteco de la ĝermoj enkondukendaj
 por ricevo de sama finfina grandeco estas pli malmulta. Ne tute
@@ -329,7 +329,7 @@ procezoj, kiuj estas konataj rilate al aliaj organikaj kaj neorganikaj
 substancoj, kiuj elmontras pli malgravajn kompleksecojn.
 
 Tamen rekomendiĝas koncerne venontajn esplorojn la evoluon de pluaj
-tíurilataj matematikaj modeloj, kiuj inkluzivos, sub la samaj
+tiurilataj matematikaj modeloj, kiuj inkluzivos, sub la samaj
 eksperimentaj kondiĉoj, kaj la influon de la kristalgrandeco sur la
 kreskorapideco kaj la nukleiĝorapidecon.
 

@@ -554,7 +554,7 @@ Fr), - Sci. Rev., 32 (1981) 59-92, Pizo.
 
 8. Kavka, J. (1983): Lingua latina versus Esperanto. - Starto, 1, 7-8. Praha.
 
-9. KAvka, J. (1993) Asimilado de propraj nomoj - natura proceso en
+9. Kavka, J. (1993) Asimilado de propraj nomoj - natura proceso en
 Esperanto. - Starto, 13-15. Brno.
 
 10. Kavka, J. (1996): Kontribue al PIV. Homonimoj en Esperanto, konsiderataj

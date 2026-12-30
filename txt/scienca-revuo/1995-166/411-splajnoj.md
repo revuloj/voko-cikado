@@ -5,7 +5,7 @@ author: Ivan L. Andronov
 lang: eo
 magazine: Scienca Revuo
 volume: 166
-year: 1994
+year: 1995
 keywords: 
     - matematiko
     - analitiko
@@ -185,7 +185,7 @@ sistemon de $L$ liniaj ekvacioj:
 $$\times\begin{pmatrix}\beta_1\\\beta_2\\\beta_3\\ \vdots\\ \beta_L\end{pmatrix}
 = \begin{pmatrix}D_1-D_L\\D_2-D_1\\D_3-D_2\\ \vdots\\ D_L-D_{L-1}\end{pmatrix}$$
 
-(perioda splajno, kian ni markas kiel "slajno de tipo I", aŭ
+(perioda splajno, kian ni markas kiel "splajno de tipo I", aŭ
 
 [(9)]{.fno #e-9}  $\displaystyle\begin{pmatrix}
  -h_1 & h_1 & 0 & 0 & \cdots & 0 & 0 \\
@@ -198,7 +198,7 @@ $$\times\begin{pmatrix}\beta_1\\\beta_2\\\beta_3\\ \vdots\\ \beta_L\end{pmatrix}
 $$\times\begin{pmatrix}\beta_1\\\beta_2\\\beta_3\\ \vdots\\ \beta_L\end{pmatrix}
 = \begin{pmatrix}h_L^2\Delta_1\\D_2-D_1\\D_3-D_2\\ \vdots\\ -h_{L-1}^2\Delta_{L-3}\end{pmatrix}$$
 
-(slpajno II) aŭ $β_1=β_L=0$,
+(splajno II) aŭ $β_1=β_L=0$,
 
 
 [(10)]{.fno #e-10}  $\displaystyle\begin{pmatrix}
@@ -401,7 +401,7 @@ polinomo IV (ekz. [Dimarskij]{.maldense} k.a. 1963) kaj splajnoj II, III
 Estas notinde, ke $g_j=g_{L+i−j}$.
 
 La glatigaj splajnoj ankaŭ povas esti uzataj por integralado (vidu
-[Andronov]{.maldense} 1986 por detaladiskuto kaj FORTRAN-lingvaj programoj).
+[Andronov]{.maldense} 1986 por detala diskuto kaj FORTRAN-lingvaj programoj).
 
 ## 5. Integralado de kvadratoj de funkcioj
 
@@ -519,7 +519,7 @@ la oscilaĵoj ne estas signifaj) dependas de kvanto da "karakterizaj
 punktoj" $L$. El fig. [4](#bld-4), $m_0 \approx L/2+2±1$. Tial se valoroj
 de $L$ estas la samaj por "splajna" kaj "trigonometria"
 aproksimado, la splajnoj aproksimas "eksperimentajn" punktojn pli bone
-iomete --- ili havas "ekstrajn oscilajojn" kun $m>L/2$.
+iomete --- ili havas "ekstrajn oscilaĵojn" kun $m>L/2$.
 
 Estas notinde, ke la grado de proksimeco inter punktoj kaj kurbo pliiĝas
 kun pliiĝo de $L$. Tamen se pli multe da parametroj oni havas,

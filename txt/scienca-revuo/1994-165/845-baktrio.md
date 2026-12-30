@@ -1,5 +1,5 @@
 ---
-title: La Formado de Frupolitikaj Rilatoj en la Protobaktria Civilizacio de la Bronza Epoko
+title: La Formado de frupolitikaj rilatoj en la Protobaktria civilizacio de la Bronza Epoko
 author: Vladimir I. Ionesov
 lang: eo
 magazine: Scienca Revuo
@@ -59,7 +59,7 @@ socio" (1976, p. 84).
 
 Tuŝante la politikan evoluon de la nenomadaj socioj de antikva Baktrio,
 [V. M. Masson]{.maldense} karakterizis ilin kiel "socion de kompleksa sociala
-strukturo, en kiu la instituigo de la sekulara potenco akcelas la
+strukturo, en kiu la institutigo de la sekulara potenco akcelas la
 kreskadon de la rolo de la administraj kaj militaj funkcionoj de la
 registoj, pro la kulturigo de novaj teritorioj kaj intensiĝo de
 intertribaj kaj eble ankaŭ de interetnaj kolizioj " (1984, p. 62).
@@ -214,7 +214,7 @@ rimarkeblas ankaŭ en la enteriga ilaro (modlitaj potoj kun geometria
 ornamento k.a.) ([Bildo 7](#bld-7)) kaj, kio estas aparte grava, en la
 antropologia konsisto de la loĝantaro.
 
-![Bildo 7: Arkeotogiaj aĵoj de la fina stadio, kiuj reflektas la
+![Bildo 7: Arkeologiaj aĵoj de la fina stadio, kiuj reflektas la
 influojn de la tradicioj de la stepaj brutbredistaj kulturoj.](845-baktrio_bld-7.png){#bld-7}
 
 Aliflanke, la kreskado de redistribu-ekonomia ekspluatado sekvigis la

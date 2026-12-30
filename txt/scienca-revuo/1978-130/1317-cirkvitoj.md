@@ -75,7 +75,7 @@ produktataj HICoj:
 
 1.  **Plurĉipa HICo** estas kunmetita el pluraj monolitaj ICoj, reciproke interkonektitaj en unu skatolo.
 2.  **Minctavola HICo** estas integrita cirkvito, kies unuopaj komponantoj estas formitaj per sinsekva deponado de mincaj konduktivaj tavoloj kaj izolaj materialoj sur nekonduktiva substrato. La cirkvito povas esti kompletigita per kelkaj diskretaj komponantoj alkonektitaj al tavola konduktilaro per diversaj metodoj. La minca tavolo estas konduktiva, duonkonduktiva aŭ izola tavolo dika 0,1 --- 10^3^nm, metita sur la substraton de HICo plej ofte per vakua vapordeponado aŭ katoda disŝprucado.
-3.  **Diktavola HICo** estas integrita cirkvito, kies unuopaj komponantoj estas formitaj per sinsekva deponado de dikaj konduktivaj tavoloj kaj izolaj materialoj sur nekonduktivan substraton. La cirkvito povas esti kompletigita ankaŭ per kelkaj diskretaj komponantoj. La dika tavolo estas konduktiva aŭ izola tavolo dika 10 - 100 jum, metita sur la sub-straton de HICo kutime per serigrafia teKnologio.
+3.  **Diktavola HICo** estas integrita cirkvito, kies unuopaj komponantoj estas formitaj per sinsekva deponado de dikaj konduktivaj tavoloj kaj izolaj materialoj sur nekonduktivan substraton. La cirkvito povas esti kompletigita ankaŭ per kelkaj diskretaj komponantoj. La dika tavolo estas konduktiva aŭ izola tavolo dika 10 - 100 jum, metita sur la sub-straton de HICo kutime per serigrafia teknologio.
 4.  **Kombinita HICo** estas monolita integrita cirkvito, enhavanta aktivajn komponantojn. Sur ĝi estas deponitaj minctavolaj konduktilaroj kaj pasivaj komponantoj. Ĉe fabrikado oni uzas procedojn aplikeblajn en la teknologio de monolitaj cirkvitoj.
 
 ## 4. La bazaj elementoj de HICoj
@@ -194,7 +194,7 @@ reto estas formitaj dezirataj skemoj el malplenaj maŝoj, tra kiuj oni
 trapremas la paston sur la substraton. La dikeco de fajna reto kaj la
 premo de forviŝilo influas la dikecon de tavoligita pasto. Poste sekvas
 sekigado kaj brulizado en difinitaj temperaturoj. Per la serigrafia
-telinologio estas eble krei sinsekve kelkajn tavolojn per ripeta depono
+teknologio estas eble krei sinsekve kelkajn tavolojn per ripeta depono
 kaj brulizo de ĉiu tavolo.
 
 La pluaj fabrikaj operacioj ĉe la minctavolaj kaj la diktavolaj

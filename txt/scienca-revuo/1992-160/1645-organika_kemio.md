@@ -158,7 +158,7 @@ por plilarĝigi certan ringon povas esti reduktita je tri principoj:
 
 1.  spliti la plej mallongan ponton en biciklo C por doni makrociklon D;
 2.  enŝlosi funkciizitan flankan ĉenon, kiu almembrigas en la
-    ringo-plilargiga procezo (E → F);
+    ringo-plilarĝiga procezo (E → F);
 3.  du flankaj ĉenoj formas novan ciklon kun simultana splitiĝo de la
     origina ringo (G → H).
 

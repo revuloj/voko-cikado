@@ -26,7 +26,7 @@ STEB: https://www.eventoj.hu/steb/gxenerala_naturscienco/terminologio/terminolog
 
 ## Antaŭrimarkoj
 
-1. Konsciante, ke la diskutoj pri kelkaj bazaj terminoj de la terminologio en kaj ekster Esperanto daŭras, ni uzas por tiu ĉi traduko "terminaro" en la senco de "Nocioj kaj nocio-sistemoj de speciala fako prezentitaj per nomoj aŭ aliaj signoj" kaj "terminologio" en la senco de "scienco pri nocioj kaj terminoj ĝenerale; scienca branĉo, kiu disponigas metodojn por esplorado, evoluigo kaj ürezentado de terminaroj de iuj fakroj", kvankam la germana originalo por ambaŭ nocioj uzas la terminon "[Terminologie]{.maldense}". La titolo de la prelego (de: "[Internationale Zusammenarbeit in der Terminologieplanung]{.maldense}") do celas internacian kunlaboron en la planado der terminaroj kaj de terminologio.
+1. Konsciante, ke la diskutoj pri kelkaj bazaj terminoj de la terminologio en kaj ekster Esperanto daŭras, ni uzas por tiu ĉi traduko "terminaro" en la senco de "Nocioj kaj nocio-sistemoj de speciala fako prezentitaj per nomoj aŭ aliaj signoj" kaj "terminologio" en la senco de "scienco pri nocioj kaj terminoj ĝenerale; scienca branĉo, kiu disponigas metodojn por esplorado, evoluigo kaj prezentado de terminaroj de iuj fakoj", kvankam la germana originalo por ambaŭ nocioj uzas la terminon "[Terminologie]{.maldense}". La titolo de la prelego (de: "[Internationale Zusammenarbeit in der Terminologieplanung]{.maldense}") do celas internacian kunlaboron en la planado der terminaroj kaj de terminologio.
 
 2. Tiu ĉi teksto baziĝas sur germanlingva originalo, kiun prezentis d-ro [Gerhard Budin]{.maldense} ([Infoterm]{.maldense}) dum la TEC-Konferenco 1992 (konferenco de Terminologia Esperanto-Centro de UEA, kadre de la 77a Universala Kongreso de Esperanto en Vieno) kaj ties esperanta traduko, kiun samloke prezentis d-ro [Detlev Blanke]{.maldense}. (Pri la konferenco kp. la raporton en *Esperanto* 9/92, p. 52).
 
@@ -201,7 +201,7 @@ helpo ebligas diversspecajn aplikojn, kiel ekzemple:
 -   ĉe la teknika verkado (de fakuloj ĝenerale, sed ankaŭ de sciencaj
     redaktoroj, marketingo-fakuloj ktp),
 -   ĉe la inform-prilaborado kaj inform-retrovado,
--   ĉe Ía instruado de fakaj lingvoj,
+-   ĉe la instruado de fakaj lingvoj,
 -   ĉe la faka instruado kaj trejnado,
 -   ĉe la transdono de scioj kaj teknologioj ktp.
 
@@ -251,7 +251,7 @@ rilatoj kun aliaj nocioj. Pro tio la terminologio okupiĝas pri
     -   nocioj,
     -   nocio-prezentoj.
 
-La terminografio --- aparte la komputiligita termino-grafio ---
+La terminografio --- aparte la komputiligita terminografio ---
 disponigas praktikajn metodojn por registri kaj prilabori terminarajn
 informojn. La terminografio estas intime ligita al la informadiko,
 aparte al informado kaj dokumentado. Nuntempe sendube konstateblas, ke
@@ -280,7 +280,7 @@ jaroj tiu kunlaboro pligraviĝis. Tial dum la lastaj jaroj fondiĝis aro
 da novaj internaciaj, regionaj kaj naciaj terminologio-institucioj kaj
 organizaĵoj. La varieco kaj multflankeco de la diversaj strukturoj kaj
 kadraj kondiĉoj de la internacia kunlaboro postulas adekvatan
-internacian planadon kaj kunordig-adon. Tiun funkcion plenumas [Infoterm]{.maldense}
+internacian planadon kaj kunordigadon. Tiun funkcion plenumas [Infoterm]{.maldense}
 kiel internacia terminologia centro. Sub akompana konsilado per la
 [Infoterm]{.maldense}-konsilantaro cento da institucioj kaj miloj da ekspertoj
 kunlaboras kadre de diversaj programoj kaj projektoj.
@@ -288,7 +288,7 @@ kunlaboras kadre de diversaj programoj kaj projektoj.
 La agadon de [Infoterm]{.maldense} subtenas diversaj fakorganizaĵoj, kiel ekzemple:
 
 -   la internacia normigo-komitato (ISO/TC 37 "Terminologio
-    (principoj kaj kunordigado)", kiuzorgas pri la normigo de terminologiaj
+    (principoj kaj kunordigado)", kiu zorgas pri la normigo de terminologiaj
     principoj kaj metodoj,
 -   la Internacia Instituto pri Terminologio-Esplorado (IITF),
     sin engaĝanta por la kunlaboro en priterminologiaj instruado, trejnado

@@ -87,7 +87,7 @@ Tamen inkubacio de limfocitoj el periferia sango de sanaj
 homoj kun retinoa acido subpremas aktivecon de NM-ĉeloj aŭ
 antikorpodependaj murdilĉeloj. La efiko de retinoa acido al
 NM-ĉeloj estas preventebla per interferono [[12](#b-12)]. Lige kun la
-inhibicia eco de retinoa acido rimarkindas ĝia kepablo bloki membranajn $\ce{Ca^{2+}}$-kanalojn [[3](#b-3)].
+inhibicia eco de retinoa acido rimarkindas ĝia kapablo bloki membranajn $\ce{Ca^{2+}}$-kanalojn [[3](#b-3)].
 
 Apliko de vitamino A stimulas likvaĵan imunan respondon
 al T-dependaj (sed ne T-sendependaj) antigenoj [[4](#b-4)]. Tio estas bazita sur la vitamina influo al antigenspecifa subprema ĉela subpopulacio, pro kio dominas helpila funkcio kaj
@@ -100,12 +100,12 @@ akiras adjuvantajn ecojn [[1](#b-1)],[[13](#b-13)].
 
 Vitamino A estas grava regulilo de makrofagaj kaj neŭtrofilaj funkcioj, ĝi induktas ilian fagocitan kapablon. Aldone
 kreskas makrofaga kvanto en hepato kaj lieno. Retinolo kaj
-rotinoa acido pligrandigas produkton de superoksido, kiu estas baktericida faktoro, en polimorfonukleaj leŭkocitoj [[14](#b-14)].
+retinoa acido pligrandigas produkton de superoksido, kiu estas baktericida faktoro, en polimorfonukleaj leŭkocitoj [[14](#b-14)].
 
 Retinolo ne nur fortigas kontraŭinfektan rezistecon, sed
 eble aktivigas antikorpoformadon per labiligo de lizosomaj
 membranoj, plibonigo de lizosoma fermenta liberiĝo kaj tiel
-ŝanĝo de antigenmetabolaj kondiĉoj en mekrofagoj. Mallonga
+ŝanĝo de antigenmetabolaj kondiĉoj en makrofagoj. Mallonga
 apliko de la vitamino en grandaj dozoj stimulas lizoziman
 kaj komplementan seran aktivecon.
 
@@ -156,7 +156,7 @@ ties sintezajn analogojn).
 
 Bakteria lipopolisakarido prodigiozano estas ricevita el
 [Serratia marcescens]{.maldense} kaj havas komplikan strukturon kun kelkmiliona molekula pezo. Mekanismo de ĝia efiko estas ligita
-unuavice kun aktivigo de mononuklea fagocita sistemo: kreskas ne nur fagocita kvanto, sed ankaŭ ties absorba kaj digesta funkcioj, lizosoma fermrnta aktiveco kaj Fc-receptora
+unuavice kun aktivigo de mononuklea fagocita sistemo: kreskas ne nur fagocita kvanto, sed ankaŭ ties absorba kaj digesta funkcioj, lizosoma fermenta aktiveco kaj Fc-receptora
 apero.
 
 Prodigiozano plialtigas nespecifan kontraŭinfektan rezistecon. Unufoja apliko de la drogo garantias, ke restos vivaj

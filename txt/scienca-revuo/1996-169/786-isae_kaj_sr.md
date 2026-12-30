@@ -1,5 +1,5 @@
 ---
-title: La Rolo de ISAE kaj Scienca Revuo en Mondo de Specialigitaj Sciencoj
+title: La rolo de ISAE kaj Scienca Revuo en mondo de specialigitaj sciencoj
 subtitle: Parolado en la membrokunveno de ISAE en Prago 1996
 author: Seiko Yamasaki 
 lang: eo
