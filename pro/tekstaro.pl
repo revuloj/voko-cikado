@@ -539,7 +539,7 @@ vrk(mo1,monato_1,1993, %..-1995
 vrk(mo2,monato_2,1999, %..-2001
     struct_monato2_html,
     tekstoj('monato2/html/*.html')).
-vrk(mo3,monato_3,2003, %..-2015
+vrk(mo3,monato_3,2002, %..-2024
     struct_monato3_html,
     tekstoj('monato3/*/0*.*')).
 

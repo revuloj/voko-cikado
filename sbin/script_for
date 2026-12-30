@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+
+# forigu script-parton el HTML-dosiero (de Monato-artikoloj)
+
+set -euo pipefail
+
+if [ "$#" -lt 1 ]; then
+  echo "Uzo: $0 <dosiero.html> [dosiero2.html ...]" >&2
+  exit 1
+fi
+
+for file in "$@"; do
+  echo "${file}"
+  
+  bak="${file}.bak"
+  cp -- "$file" "$bak"
+
+  awk '
+    BEGIN { removed = 0; in_script = 0 }
+    {
+      low = tolower($0)
+      if (!in_script && removed < 2 && index(low, "<script") > 0) {
+        in_script = 1
+        removed++
+        if (index(low, "</script>") > 0) in_script = 0
+        next
+      }
+      if (in_script) {
+        if (index(low, "</script>") > 0) in_script = 0
+        next
+      }
+      print
+    }
+  ' "$bak" > "$file"
+
+  rm -f -- "$bak"
+done
