@@ -509,16 +509,16 @@ teixlite_div(Dos,SekcioTitolo,Div) :-
 %%    write(ChildName), write(', '),
 
     xpath(element(ChildName,Attrs,ChildContent),/self(text),Enhavo),
-    atomic_list_concat(Frazoj,'.',Enhavo),
+    split_string(Enhavo, ".?!", "\s\t\n", Frazoj),
     forall(
 	    member(Fraz,Frazoj),
 	    once((
-		normalize_space(atom(Frazo),Fraz),
-		Frazo \= '',
-		debug(tekstaro(txt),'~q',[Frazo]),
-        fraznro(N),
-		assert(cit(Dos,SekcioTitolo,Frazo,N))
-	    ; true
+            normalize_space(string(Frazo),Fraz),
+            Frazo \= '',
+            debug(tekstaro(txt),'~q',[Frazo]),
+            fraznro(N),
+            assert(cit(Dos,SekcioTitolo,Frazo,N))
+            ; true
 	    ))
 	).
 
@@ -574,17 +574,18 @@ markdown_teksto(Dos,Titolo,File) :-
     markdown_frazoj(Dos,Titolo,Enhavo).
 
 markdown_frazoj(Dos,Titolo,Teksto) :-
-    atom_codes(T,Teksto),
-    atomic_list_concat(Frazoj,'.',T),
+    string_codes(T,Teksto),
+    split_string(T, ".?!", "\s\t\n", Frazoj),
     forall(
         member(Fraz,Frazoj),
         once((
-        normalize_space(atom(Frazo),Fraz),
-        Frazo \= '',
-        debug(tekstaro(txt),'~q',[Frazo]),
-        fraznro(N),
-        assert(cit(Dos,Titolo,Frazo,N))
-        ; true))
+            normalize_space(string(Frazo),Fraz),
+            Frazo \= '',
+            debug(tekstaro(txt),'~q',[Frazo]),
+            fraznro(N),
+            assert(cit(Dos,Titolo,Frazo,N))
+            ; true
+        ))
     ).	    
 
 
@@ -605,17 +606,17 @@ monato2_html(Dos,Titolo,File) :-
     assert(aut(Dos,Titolo,Autoro)),
     \+ (
 	xpath(Root,body//p(text),Enhavo),
-	atomic_list_concat(Frazoj,'.',Enhavo),
+    split_string(Enhavo, ".?!", "\s\t\n", Frazoj),
 	forall(
 	    member(Fraz,Frazoj),
 	    once((
-		normalize_space(atom(Frazo),Fraz),
-		Frazo \= '',
-		lat3_utf8(Frazo,F),
-		debug(tekstaro(txt),'~q',[F]),
-        fraznro(N),
-		assert(cit(Dos,Titolo,F,N))
-	      ; true
+            normalize_space(string(Frazo),Fraz),
+            Frazo \= '',
+            lat3_utf8(Frazo,F),
+            debug(tekstaro(txt),'~q',[F]),
+            fraznro(N),
+            assert(cit(Dos,Titolo,F,N))
+	        ; true
 	    ))
 	),
 	fail
@@ -637,16 +638,16 @@ monato3_html(Dos,Titolo,File) :-
     assert(aut(Dos,Titolo,Autoro)),
     \+ (
 	xpath(Root,body//p(text),Enhavo),
-	atomic_list_concat(Frazoj,'.',Enhavo),
+    split_string(Enhavo, ".?!", "\s\t\n", Frazoj),
 	forall(
 	    member(Fraz,Frazoj),
 	    once((
-		normalize_space(atom(Frazo),Fraz),
-		Frazo \= '',
-		debug(tekstaro(txt),'~q',[Frazo]),
-        fraznro(N),
-		assert(cit(Dos,Titolo,Frazo,N))
-	      ; true
+            normalize_space(string(Frazo),Fraz),
+            Frazo \= '',
+            debug(tekstaro(txt),'~q',[Frazo]),
+            fraznro(N),
+            assert(cit(Dos,Titolo,Frazo,N))
+	        ; true
 	    ))
 	),
 	fail
@@ -676,22 +677,22 @@ biblio_chapitroj(VrkTxt,1) --> biblio_chapitro_teksto(VrkTxt,1). % ekz. Obadja (
 biblio_chapitroj(_,_) -->[].
 
 biblio_chapitro(VrkTxt,No) --> biblio_chapitro_titolo(No,SubTitolo), "\n\n",
-			       { SubTitolo = '' -> true
+			       { SubTitolo = "" -> true
 				 ; 
                     fraznro(N),assert(cit(VrkTxt,No,SubTitolo,N))
 			       },
 			       biblio_chapitro_teksto(VrkTxt,No).
 
-biblio_chapitro_titolo(No,'') --> blanks, "Ĉapitro", white, integer(No), !,
+biblio_chapitro_titolo(No,"") --> blanks, "Ĉapitro", white, integer(No), !,
 			       { debug(tekstaro(chap),'  ĉap ~q',[No]) }.
 biblio_chapitro_titolo(No,SubTitolo) --> blanks, "Psalmo", white, integer(No), !,
 				{ debug(tekstaro(chap),'  psa ~q',[No]) },
                                 (
 				    % post psalmo-titolo foje aperas subtitolo
 				    "\n", biblio_subtitolo(SubTit),
-				    { atom_codes(SubTitolo,SubTit) }
+				    { string_codes(SubTitolo,SubTit) }
 				 ;
-				    [], { SubTitolo = '' }
+				    [], { SubTitolo = "" }
 				). 
 			     
 biblio_subtitolo(SubTitolo) --> "\n",
@@ -719,11 +720,11 @@ biblio_alineo(VrkTxt,ChapNo,AlnNo) -->
     integer(AlnNo), blank, string_without("\n1234567890",Text1),
     biblio_alineo_tail(Text2),
     {
-	append(Text1,[32|Text2],Text),
-	atom_codes(T,Text),
-    fraznro(N),
-	assert(cit(VrkTxt,ChapNo:AlnNo,T,N)),
-	debug(tekstaro(txt),'    ~d:~d ~q',[ChapNo,AlnNo,T])
+        append(Text1,[32|Text2],Text),
+        string_codes(T,Text),
+        fraznro(N),
+        assert(cit(VrkTxt,ChapNo:AlnNo,T,N)),
+        debug(tekstaro(txt),'    ~d:~d ~q',[ChapNo,AlnNo,T])
     }.
 biblio_alineo_tail([]) --> biblio_piednoto. 
 biblio_alineo_tail(Text) --> "\n",
@@ -771,19 +772,20 @@ monato_teksto(Dos,Titolo) -->
 
 
 monato_teksto_frazoj(Dos,Titolo,Teksto) :-
-    atom_codes(T,Teksto),
-    atomic_list_concat(Frazoj,'.',T),
+    string_codes(T,Teksto),
+    split_string(T, ".?!", "\s\t\n", Frazoj),
     forall(
 	    member(Fraz,Frazoj),
 	    once((
-		normalize_space(atom(Frazo),Fraz),
-		Frazo \= '',
-		%Fraz=F,
-		cx_utf8(Fraz,F),
-		debug(tekstaro(txt),'~q',[F]),
-        fraznro(N),
-		assert(cit(Dos,Titolo,F,N))
-	    ; true))
+            normalize_space(string(Frazo),Fraz),
+            Frazo \= '',
+            %Fraz=F,
+            cx_utf8(Fraz,F),
+            debug(tekstaro(txt),'~q',[F]),
+            fraznro(N),
+            assert(cit(Dos,Titolo,F,N))
+            ; true
+        ))
 	).	
 
 

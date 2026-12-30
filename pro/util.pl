@@ -70,3 +70,19 @@ show_mem_stats :-
      ; close(In), !),
     fail.
 
+atom_stat :-
+    statistics(atoms, Count),
+    statistics(atom_space, Bytes),
+    MB is Bytes / (1024 * 1024),
+    format('Atoms: ~D, Atom-Space: ~2f MB (~D bytes)~n', [Count, MB, Bytes]).    
+
+pred_stat :-
+    findall(Size-Name/Arity,
+     ( current_predicate(tekstaro:Name/Arity),
+       functor(Head, Name, Arity),
+       predicate_property(tekstaro:Head, size(Size))
+     ),
+     Pairs),
+   sort(1, @>=, Pairs, Sorted),
+   ( length(Top, 20), append(Top, _, Sorted) -> true ; Top = Sorted ),
+   maplist(writeln, Top).

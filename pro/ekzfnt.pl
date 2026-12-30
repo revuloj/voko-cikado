@@ -46,7 +46,7 @@ printbest(Method,Max,Sercho,Vrk) :-
 		     once((
 			Method=ngram,
 			Cit = cit(_,_,Text,_),	 
-			debug_ngrams(Sercho,Text,4)
+			util:debug_ngrams(Sercho,Text,4)
 			;
 			true
 		     ))
